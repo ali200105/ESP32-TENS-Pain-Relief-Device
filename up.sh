@@ -1,3 +1,5 @@
 #!/usr/bin/env bash
-git pull --rebase && git add -A && git commit -m "update" && git push
+git add -A
+git commit -m "update" || true
+git pull --rebase && git push
 read -p "Done. Press Enter..."
