@@ -8,13 +8,34 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 
 ### Primary Prototype View
 
-![3D View](images/3d.gif)![TENS Prototype and Electrode Placement](images/1.png)
-![PCB Layout PNG](hardware/PCB-diagram.png)
-![Circuit Diagram 1](hardware/circuit-diagram-1.png)
-![Circuit Diagram 2](hardware/circuit-diagram-2.png) 
-![Circuit Diagram 3](hardware/circuit-diagram-3.png)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/1.png" alt="Showcase View" width="100%">
+      <br>
+      <sub><b>Showcase View</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/2.png" alt="Back View" width="100%">
+      <br>
+      <sub><b>Back View</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/3.png" alt="Front View" width="100%">
+      <br>
+      <sub><b>Front View</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/4.png" alt="Detailed View" width="100%">
+      <br>
+      <sub><b>Detailed View</b></sub>
+    </td>
+  </tr>
+</table>
 
-### Research Poster & 3D View
+### Research Poster
  ![A0 Research Poster](images/A0-poster.jpg) |  |
 ---
 
@@ -23,9 +44,35 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 ![System Block Diagram](images/boxdiagram.png)
 ---
 
-## Hardware & Circuit Diagrams
-
-### Circuit Schematics
+##  Circuit Diagrams
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="hardware/PCB-diagram.png">
+        <img src="Hardware/thumbs_white/PCB-diagram.png" alt="PCB diagram" width="100%">
+      </a>
+      <br>
+      <sub><b>PCB diagram</b> — اضغط للمشاهدة بدقة كاملة</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="hardware/circuit-diagram-1.png" alt="Hardware view 2" width="100%">
+      <br>
+      <sub><b>Hardware View 2</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="hardware/circuit-diagram-2.png" alt="Hardware view 3" width="100%">
+      <br>
+      <sub><b>Hardware View 3</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="hardware/circuit-diagram-3.png" alt="Hardware view 4" width="100%">
+      <br>
+      <sub><b>Hardware View 4</b></sub>
+    </td>
+  </tr>
+</table>
 
 ### PCB Layout 
 
