@@ -15,7 +15,7 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 
 <p align="center">
   <a href="images/1.png">
-    <img src="images/thumbs/1.jpg" alt="Showcase View" width="75%">
+    <img src="images/thumbs/1.png" alt="Showcase View" width="75%">
   </a><br>
   <sub><b>Showcase View</b> — click here to view full resolution</sub>
 </p>
@@ -24,13 +24,13 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
   <tr>
     <td align="center" width="50%">
       <a href="images/2.png">
-        <img src="images/thumbs/2.jpg" alt="Back View" width="100%">
+        <img src="images/thumbs/2.png" alt="Back View" width="100%">
       </a><br>
       <sub><b>Back View</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
       <a href="images/3.png">
-        <img src="images/thumbs/3.jpg" alt="Front View" width="100%">
+        <img src="images/thumbs/3.png" alt="Front View" width="100%">
       </a><br>
       <sub><b>Front View</b> — click here to view full resolution</sub>
     </td>
@@ -38,7 +38,7 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="images/4.png">
-        <img src="images/thumbs/4.jpg" alt="Detailed View" width="100%">
+        <img src="images/thumbs/4.png" alt="Detailed View" width="100%">
       </a><br>
       <sub><b>Detailed View</b> — click here to view full resolution</sub><br>
       <sub><b>A:</b> Variable resistor controlling current intensity.<br><sub>هي المقاومة المتغيرة التي تتحكم في شدة التيار.</sub></sub><br>
@@ -63,19 +63,19 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
   <tr>
     <td align="center" width="33.33%">
       <a href="hardware/circuit-diagram-1.png">
-        <img src="hardware/thumbs/circuit-diagram-1.jpg" alt="Circuit Diagram 1" width="100%">
+        <img src="hardware/thumbs/circuit-diagram-1.png" alt="Circuit Diagram 1" width="100%">
       </a><br>
       <sub><b>Circuit Diagram 1</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="33.33%">
       <a href="hardware/circuit-diagram-2.png">
-        <img src="hardware/thumbs/circuit-diagram-2.jpg" alt="Circuit Diagram 2" width="100%">
+        <img src="hardware/thumbs/circuit-diagram-2.png" alt="Circuit Diagram 2" width="100%">
       </a><br>
       <sub><b>Circuit Diagram 2</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="33.33%">
       <a href="hardware/circuit-diagram-3.png">
-        <img src="hardware/thumbs/circuit-diagram-3.jpg" alt="Circuit Diagram 3" width="100%">
+        <img src="hardware/thumbs/circuit-diagram-3.png" alt="Circuit Diagram 3" width="100%">
       </a><br>
       <sub><b>Circuit Diagram 3</b> — click here to view full resolution</sub>
     </td>
@@ -90,7 +90,7 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 
 <p align="center">
   <a href="hardware/PCB-diagram.png">
-    <img src="hardware/thumbs/PCB-diagram.jpg" alt="PCB diagram" width="85%">
+    <img src="hardware/thumbs/PCB-diagram.png" alt="PCB diagram" width="85%">
   </a><br>
   <sub><b>PCB diagram</b> — click here to view full resolution</sub>
 </p>
@@ -114,13 +114,13 @@ The circuit first steps up a **12 V** supply to a variable high voltage reaching
   <tr>
     <td align="center" width="50%">
       <a href="images/boxdiagram.png">
-        <img src="images/thumbs/boxdiagram.jpg" alt="System Block Diagram" width="100%">
+        <img src="images/thumbs/boxdiagram.png" alt="System Block Diagram" width="100%">
       </a><br>
       <sub><b>System Block Diagram</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
       <a href="images/flowchart.png">
-        <img src="images/thumbs/flowchart.jpg" alt="System Flowchart" width="100%">
+        <img src="images/thumbs/flowchart.png" alt="System Flowchart" width="100%">
       </a><br>
       <sub><b>System Flowchart</b> — click here to view full resolution</sub>
     </td>
@@ -137,13 +137,13 @@ The circuit first steps up a **12 V** supply to a variable high voltage reaching
   <tr>
     <td align="center" width="50%">
       <a href="images/driver-pulses.png">
-        <img src="images/thumbs/driver-pulses.jpg" alt="Driver Pulses" width="100%">
+        <img src="images/thumbs/driver-pulses.png" alt="Driver Pulses" width="100%">
       </a><br>
       <sub><b>Driver Pulses</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
       <a href="images/stimulation-pulses.png">
-        <img src="images/thumbs/stimulation-pulses.jpg" alt="Stimulation Pulses" width="100%">
+        <img src="images/thumbs/stimulation-pulses.png" alt="Stimulation Pulses" width="100%">
       </a><br>
       <sub><b>Stimulation Pulses</b> — click here to view full resolution</sub>
     </td>
