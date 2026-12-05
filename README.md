@@ -3,7 +3,10 @@
 A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation (TENS)** prototype designed and implemented for non-pharmacological pain relief, developed as a graduation project in Biomedical Electronics Engineering at the University of Aleppo.
 
 <p align="center">
-  <img src="images/3d.gif" alt="TENS Prototype Demo" width="75%">
+  <a href="images/3d.gif">
+    <img src="images/thumbs/3d.gif" alt="TENS Prototype Demo" width="75%">
+  </a><br>
+  <sub><b>3D Prototype Demo</b> — click here to view full resolution</sub>
 </p>
 
 ---
@@ -13,22 +16,30 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/1.png" alt="Showcase View" width="100%"><br>
-      <sub><b>Showcase View</b></sub>
+      <a href="images/1.png">
+        <img src="images/thumbs/1.png" alt="Showcase View" width="100%">
+      </a><br>
+      <sub><b>Showcase View</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
-      <img src="images/2.png" alt="Back View" width="100%"><br>
-      <sub><b>Back View</b></sub>
+      <a href="images/2.png">
+        <img src="images/thumbs/2.png" alt="Back View" width="100%">
+      </a><br>
+      <sub><b>Back View</b> — click here to view full resolution</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="images/3.png" alt="Front View" width="100%"><br>
-      <sub><b>Front View</b></sub>
+      <a href="images/3.png">
+        <img src="images/thumbs/3.png" alt="Front View" width="100%">
+      </a><br>
+      <sub><b>Front View</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
-      <img src="images/4.png" alt="Detailed View" width="100%"><br>
-      <sub><b>Detailed View</b></sub>
+      <a href="images/4.png">
+        <img src="images/thumbs/4.png" alt="Detailed View" width="100%">
+      </a><br>
+      <sub><b>Detailed View</b> — click here to view full resolution</sub>
     </td>
   </tr>
 </table>
@@ -40,16 +51,22 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 <table>
   <tr>
     <td align="center" width="33.33%">
-      <img src="hardware/circuit-diagram-1.png" alt="Circuit Diagram 1" width="100%"><br>
-      <sub><b>Circuit Diagram 1</b></sub>
+      <a href="hardware/circuit-diagram-1.png">
+        <img src="hardware/thumbs/circuit-diagram-1.png" alt="Circuit Diagram 1" width="100%">
+      </a><br>
+      <sub><b>Circuit Diagram 1</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="33.33%">
-      <img src="hardware/circuit-diagram-2.png" alt="Circuit Diagram 2" width="100%"><br>
-      <sub><b>Circuit Diagram 2</b></sub>
+      <a href="hardware/circuit-diagram-2.png">
+        <img src="hardware/thumbs/circuit-diagram-2.png" alt="Circuit Diagram 2" width="100%">
+      </a><br>
+      <sub><b>Circuit Diagram 2</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="33.33%">
-      <img src="hardware/circuit-diagram-3.png" alt="Circuit Diagram 3" width="100%"><br>
-      <sub><b>Circuit Diagram 3</b></sub>
+      <a href="hardware/circuit-diagram-3.png">
+        <img src="hardware/thumbs/circuit-diagram-3.png" alt="Circuit Diagram 3" width="100%">
+      </a><br>
+      <sub><b>Circuit Diagram 3</b> — click here to view full resolution</sub>
     </td>
   </tr>
 </table>
@@ -61,8 +78,10 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 ## PCB Diagram
 
 <p align="center">
-  <img src="hardware/thumbs_white/PCB-diagram.png" alt="PCB diagram" width="85%"><br>
-  <sub><b>PCB diagram</b></sub>
+  <a href="hardware/PCB-diagram.png">
+    <img src="hardware/thumbs/PCB-diagram.png" alt="PCB diagram" width="85%">
+  </a><br>
+  <sub><b>PCB diagram</b> — click here to view full resolution</sub>
 </p>
 
 ---
@@ -72,12 +91,16 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/boxdiagram.png" alt="System Block Diagram" width="100%"><br>
-      <sub><b>System Block Diagram</b></sub>
+      <a href="images/boxdiagram.png">
+        <img src="images/thumbs/boxdiagram.png" alt="System Block Diagram" width="100%">
+      </a><br>
+      <sub><b>System Block Diagram</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
-      <img src="images/flowchart.png" alt="System Flowchart" width="100%"><br>
-      <sub><b>System Flowchart</b></sub>
+      <a href="images/flowchart.png">
+        <img src="images/thumbs/flowchart.png" alt="System Flowchart" width="100%">
+      </a><br>
+      <sub><b>System Flowchart</b> — click here to view full resolution</sub>
     </td>
   </tr>
 </table>
@@ -91,12 +114,16 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/driver-pulses.png" alt="Driver Pulses" width="100%"><br>
-      <sub><b>Driver Pulses</b></sub>
+      <a href="images/driver-pulses.png">
+        <img src="images/thumbs/driver-pulses.png" alt="Driver Pulses" width="100%">
+      </a><br>
+      <sub><b>Driver Pulses</b> — click here to view full resolution</sub>
     </td>
     <td align="center" width="50%">
-      <img src="images/stimulation-pulses.png" alt="Stimulation Pulses" width="100%"><br>
-      <sub><b>Stimulation Pulses</b></sub>
+      <a href="images/stimulation-pulses.png">
+        <img src="images/thumbs/stimulation-pulses.png" alt="Stimulation Pulses" width="100%">
+      </a><br>
+      <sub><b>Stimulation Pulses</b> — click here to view full resolution</sub>
     </td>
   </tr>
 </table>
@@ -105,8 +132,9 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 
 <p align="center">
   <a href="images/A0-poster.jpg">
-    <img src="images/A0-poster.jpg" alt="A0 Research Poster" width="80%">
-  </a>
+    <img src="images/thumbs/A0-poster.jpg" alt="A0 Research Poster" width="80%">
+  </a><br>
+  <sub><b>A0 Research Poster</b> — click here to view full resolution</sub>
 </p>
 
 ---
