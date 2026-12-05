@@ -3,7 +3,7 @@
 A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation (TENS)** prototype designed and implemented for non-pharmacological pain relief, developed as a graduation project in Biomedical Electronics Engineering at the University of Aleppo.
 
 <p align="center">
-  <img src="images/demo.gif" alt="TENS Prototype Demo" width="75%">
+  <img src="images/3d.gif" alt="TENS Prototype Demo" width="75%">
 </p>
 
 ---
