@@ -8,42 +8,28 @@ A portable, microcontroller-based **Transcutaneous Electrical Nerve Stimulation 
 
 ### Primary Prototype View
 
-![3D View](images/3d.gif)
-![TENS Prototype and Electrode Placement](images/1.png)
+![3D View](images/3d.gif)![TENS Prototype and Electrode Placement](images/1.png)
+![PCB Layout PNG](hardware/PCB-diagram.png)
+![Circuit Diagram 1](hardware/circuit-diagram-1.png)
+![Circuit Diagram 2](hardware/circuit-diagram-2.png) 
+![Circuit Diagram 3](hardware/circuit-diagram-3.png)
+
 ### Research Poster & 3D View
-
-| Scientific Poster | 3D Model View |
-| :---: | :---: |
-| ![A0 Research Poster](images/A0-poster.jpg) |  |
-
-* **3D View File (`3d.gif`):** [View in `images/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/images) *(3D preview reference)*
-* **Research Poster (`A0-poster.jpg`):** [View in `images/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/images)
-
+ ![A0 Research Poster](images/A0-poster.jpg) |  |
 ---
 
 ## System Block Diagram
 
 ![System Block Diagram](images/boxdiagram.png)
-
-* **Block Diagram (`boxdiagram.png`):** [View in `images/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/images)
-
 ---
 
 ## Hardware & Circuit Diagrams
 
 ### Circuit Schematics
 
-| Schematic 1 | Schematic 2 | Schematic 3 |
-| :---: | :---: | :---: |
-| ![Circuit Diagram 1](hardware/circuit-diagram-1.jpg) | ![Circuit Diagram 2](hardware/circuit-diagram-2.jpg) | ![Circuit Diagram 3](hardware/circuit-diagram-3.png) |
+### PCB Layout 
 
-* **Circuit Diagram 1 (`circuit-diagram-1.jpg`):** [View in `hardware/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/hardware)
-* **Circuit Diagram 2 (`circuit-diagram-2.jpg`):** [View in `hardware/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/hardware)
-* **Circuit Diagram 3 (`circuit-diagram-3.png`):** [View in `hardware/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/hardware)
 
-### PCB Layout (PNG)
-
-![PCB Layout PNG](hardware/pcb.png)
 
 * **PCB Layout (`pcb.png` & Hardware Files):** [View in `hardware/`](https://github.com/ali200105/ESP32-TENS-Pain-Relief-Device/tree/main/hardware)
 
